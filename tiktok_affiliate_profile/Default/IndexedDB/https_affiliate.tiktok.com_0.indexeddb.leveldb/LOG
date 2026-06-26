@@ -1,0 +1,10 @@
+2026/06/24-16:15:05.983 2ed8 Reusing MANIFEST C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_affiliate_profile\Default\IndexedDB\https_affiliate.tiktok.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/24-16:15:05.984 2ed8 Recovering log #7
+2026/06/24-16:15:05.998 2ed8 Reusing old log C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_affiliate_profile\Default\IndexedDB\https_affiliate.tiktok.com_0.indexeddb.leveldb/000007.log 
+2026/06/24-16:15:45.957 5bb8 Level-0 table #12: started
+2026/06/24-16:15:45.975 5bb8 Level-0 table #12: 736960 bytes OK
+2026/06/24-16:15:45.979 5bb8 Delete type=0 #7
+2026/06/24-16:15:46.002 2ed8 Compacting 1@1 + 1@2 files
+2026/06/24-16:15:46.024 2ed8 Generated table #13@1: 1772 keys, 260491 bytes
+2026/06/24-16:15:46.024 2ed8 Compacted 1@1 + 1@2 files => 260491 bytes
+2026/06/24-16:15:46.025 2ed8 compacted to: files[ 0 0 1 0 0 0 0 ]

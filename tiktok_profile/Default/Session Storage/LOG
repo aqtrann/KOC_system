@@ -1,0 +1,48 @@
+2026/06/25-18:48:54.745 6694 Reusing MANIFEST C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_profile\Default\Session Storage/MANIFEST-000001
+2026/06/25-18:48:54.746 6694 Recovering log #825
+2026/06/25-18:48:54.749 6694 Reusing old log C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_profile\Default\Session Storage/000825.log 
+2026/06/25-19:18:56.575 6694 Level-0 table #830: started
+2026/06/25-19:18:56.578 6694 Level-0 table #830: 18613 bytes OK
+2026/06/25-19:18:56.580 6694 Delete type=0 #825
+2026/06/25-19:50:56.581 6694 Level-0 table #832: started
+2026/06/25-19:50:56.590 6694 Level-0 table #832: 18101 bytes OK
+2026/06/25-19:50:56.591 6694 Delete type=0 #829
+2026/06/25-20:21:56.581 7058 Level-0 table #834: started
+2026/06/25-20:21:56.589 7058 Level-0 table #834: 18174 bytes OK
+2026/06/25-20:21:56.591 7058 Delete type=0 #831
+2026/06/25-20:53:56.587 35f8 Level-0 table #836: started
+2026/06/25-20:53:56.616 35f8 Level-0 table #836: 17508 bytes OK
+2026/06/25-20:53:56.619 35f8 Delete type=0 #833
+2026/06/25-20:53:56.619 35f8 Compacting 4@0 + 1@1 files
+2026/06/25-20:53:56.622 35f8 Generated table #837@0: 22 keys, 1788 bytes
+2026/06/25-20:53:56.622 35f8 Compacted 4@0 + 1@1 files => 1788 bytes
+2026/06/25-20:53:56.623 35f8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/06/25-20:53:56.623 35f8 Delete type=2 #827
+2026/06/25-20:53:56.623 35f8 Delete type=2 #830
+2026/06/25-20:53:56.623 35f8 Delete type=2 #832
+2026/06/25-20:53:56.623 35f8 Delete type=2 #834
+2026/06/25-20:53:56.624 35f8 Delete type=2 #836
+2026/06/25-21:25:56.573 7058 Level-0 table #839: started
+2026/06/25-21:25:56.578 7058 Level-0 table #839: 18199 bytes OK
+2026/06/25-21:25:56.579 7058 Delete type=0 #835
+2026/06/25-21:58:56.582 6694 Level-0 table #841: started
+2026/06/25-21:58:56.587 6694 Level-0 table #841: 18621 bytes OK
+2026/06/25-21:58:56.589 6694 Delete type=0 #838
+2026/06/25-22:31:56.579 7b64 Level-0 table #843: started
+2026/06/25-22:31:56.582 7b64 Level-0 table #843: 17478 bytes OK
+2026/06/25-22:31:56.584 7b64 Delete type=0 #840
+2026/06/25-23:03:56.584 6694 Level-0 table #845: started
+2026/06/25-23:03:56.587 6694 Level-0 table #845: 19285 bytes OK
+2026/06/25-23:03:56.588 6694 Delete type=0 #842
+2026/06/25-23:03:56.588 6694 Compacting 4@0 + 1@1 files
+2026/06/25-23:03:56.592 6694 Generated table #846@0: 22 keys, 1815 bytes
+2026/06/25-23:03:56.592 6694 Compacted 4@0 + 1@1 files => 1815 bytes
+2026/06/25-23:03:56.593 6694 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/06/25-23:03:56.594 6694 Delete type=2 #837
+2026/06/25-23:03:56.594 6694 Delete type=2 #839
+2026/06/25-23:03:56.594 6694 Delete type=2 #841
+2026/06/25-23:03:56.594 6694 Delete type=2 #843
+2026/06/25-23:03:56.594 6694 Delete type=2 #845
+2026/06/25-23:34:56.573 6694 Level-0 table #848: started
+2026/06/25-23:34:56.576 6694 Level-0 table #848: 19641 bytes OK
+2026/06/25-23:34:56.578 6694 Delete type=0 #844

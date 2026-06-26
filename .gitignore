@@ -1,0 +1,6 @@
+# Bỏ qua các thư mục profile và cache dữ liệu
+**/Cache/
+**/Sync Data/
+**/shared_proto_db/
+**/metadata/
+**/LevelDB/

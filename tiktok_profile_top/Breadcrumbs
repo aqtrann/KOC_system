@@ -1,0 +1,77 @@
+0:01:49 Tab1 PageLoad
+0:01:50 Tab1 StartNav101 #typed
+0:01:50 Tab1 RemoveInfobar73
+0:01:50 Tab1 AddInfobar73
+0:01:50 Tab1 FinishNav101
+0:01:50 Tab1 PageLoad
+0:01:52 Tab1 StartNav102 #renderer-script #auto_subframe
+0:01:52 Tab1 FinishNav102
+0:01:52 Tab1 PageLoad
+0:01:52 Tab1 StartNav103 #renderer-script #auto_subframe
+0:01:52 Tab1 FinishNav103
+0:01:52 Tab1 PageLoad
+0:01:52 Tab1 StartNav104 #renderer-script #auto_subframe
+0:01:52 Tab1 FinishNav104
+0:01:52 Tab1 PageLoad
+0:01:52 Tab1 StartNav105 #renderer-script #auto_subframe
+0:01:52 Tab1 FinishNav105
+0:01:52 Tab1 PageLoad
+0:01:53 Tab1 StartNav106 #renderer-script #auto_subframe
+0:01:53 Tab1 FinishNav106
+0:01:53 Tab1 PageLoad
+0:01:53 Tab1 StartNav107 #renderer-script #auto_subframe
+0:01:53 Tab1 FinishNav107
+0:01:53 Tab1 PageLoad
+0:01:53 Tab1 StartNav108 #renderer-script #auto_subframe
+0:01:53 Tab1 FinishNav108
+0:01:53 Tab1 PageLoad
+0:01:53 Tab1 StartNav109 #renderer-script #auto_subframe
+0:01:53 Tab1 FinishNav109
+0:01:53 Tab1 PageLoad
+0:01:54 Tab1 StartNav110 #typed
+0:01:54 Tab1 RemoveInfobar73
+0:01:54 Tab1 AddInfobar73
+0:01:54 Tab1 FinishNav110
+0:01:55 Tab1 PageLoad
+0:01:56 Tab1 StartNav111 #renderer-script #auto_subframe
+0:01:56 Tab1 FinishNav111
+0:01:56 Tab1 PageLoad
+0:01:56 Tab1 StartNav112 #renderer-script #auto_subframe
+0:01:56 Tab1 FinishNav112
+0:01:56 Tab1 PageLoad
+0:01:57 Tab1 StartNav113 #renderer-script #auto_subframe
+0:01:57 Tab1 FinishNav113
+0:01:57 Tab1 PageLoad
+0:01:57 Tab1 StartNav114 #renderer-script #auto_subframe
+0:01:57 Tab1 FinishNav114
+0:01:57 Tab1 PageLoad
+0:01:58 Tab1 StartNav115 #renderer-script #auto_subframe
+0:01:58 Tab1 FinishNav115
+0:01:58 Tab1 PageLoad
+0:01:58 Tab1 StartNav116 #renderer-script #auto_subframe
+0:01:58 Tab1 FinishNav116
+0:01:58 Tab1 PageLoad
+0:01:58 Tab1 StartNav117 #typed
+0:01:58 Tab1 StartNav118 #renderer-script #auto_subframe
+0:01:58 Tab1 FinishNav118
+0:01:58 Tab1 PageLoad
+0:01:58 Tab1 StartNav119 #renderer-script #auto_subframe
+0:01:58 Tab1 FinishNav119
+0:01:58 Tab1 PageLoad
+0:01:58 Tab1 RemoveInfobar73
+0:01:58 Tab1 AddInfobar73
+0:01:58 Tab1 FinishNav117
+0:01:58 Tab1 PageLoad
+0:02:00 Tab1 StartNav120 #renderer-script #auto_subframe
+0:02:00 Tab1 FinishNav120
+0:02:00 Tab1 PageLoad
+0:02:00 Tab1 StartNav121 #renderer-script #auto_subframe
+0:02:00 Tab1 FinishNav121
+0:02:00 Tab1 PageLoad
+0:02:00 Tab1 StartNav122 #renderer-script #auto_subframe
+0:02:00 Tab1 FinishNav122
+0:02:00 Tab1 PageLoad
+0:02:00 Tab1 StartNav123 #renderer-script #auto_subframe
+0:02:00 Tab1 FinishNav123
+0:02:00 Tab1 PageLoad
+0:02:01 Tab1 StartNav124 #renderer-script #auto_subframe

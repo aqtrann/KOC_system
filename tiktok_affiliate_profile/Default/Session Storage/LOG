@@ -1,0 +1,23 @@
+2026/06/24-16:14:25.547 4584 Reusing MANIFEST C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_affiliate_profile\Default\Session Storage/MANIFEST-000001
+2026/06/24-16:14:25.548 4584 Recovering log #388
+2026/06/24-16:14:25.548 4584 Level-0 table #392: started
+2026/06/24-16:14:25.551 4584 Level-0 table #392: 14885 bytes OK
+2026/06/24-16:14:25.554 4584 Delete type=0 #388
+2026/06/24-19:09:05.988 4584 Level-0 table #395: started
+2026/06/24-19:09:06.026 4584 Level-0 table #395: 16110 bytes OK
+2026/06/24-19:09:06.028 4584 Delete type=0 #393
+2026/06/24-23:11:14.960 6858 Level-0 table #397: started
+2026/06/24-23:11:14.971 6858 Level-0 table #397: 11666 bytes OK
+2026/06/24-23:11:14.972 6858 Delete type=0 #394
+2026/06/25-07:23:44.856 4584 Level-0 table #399: started
+2026/06/25-07:23:44.867 4584 Level-0 table #399: 12755 bytes OK
+2026/06/25-07:23:44.869 4584 Delete type=0 #396
+2026/06/25-07:23:44.870 4584 Compacting 4@0 + 1@1 files
+2026/06/25-07:23:44.901 4584 Generated table #400@0: 4360 keys, 54670 bytes
+2026/06/25-07:23:44.901 4584 Compacted 4@0 + 1@1 files => 54670 bytes
+2026/06/25-07:23:44.903 4584 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/25-07:23:44.903 4584 Delete type=2 #390
+2026/06/25-07:23:44.903 4584 Delete type=2 #392
+2026/06/25-07:23:44.904 4584 Delete type=2 #395
+2026/06/25-07:23:44.904 4584 Delete type=2 #397
+2026/06/25-07:23:44.904 4584 Delete type=2 #399

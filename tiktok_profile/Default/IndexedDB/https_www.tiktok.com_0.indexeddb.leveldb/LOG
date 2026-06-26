@@ -1,0 +1,30 @@
+2026/06/25-22:42:25.275 31c8 Reusing MANIFEST C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_profile\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/25-22:42:25.275 31c8 Recovering log #2514
+2026/06/25-22:42:25.297 31c8 Reusing old log C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_profile\Default\IndexedDB\https_www.tiktok.com_0.indexeddb.leveldb/002514.log 
+2026/06/25-22:56:07.329 31c8 Level-0 table #2519: started
+2026/06/25-22:56:07.377 31c8 Level-0 table #2519: 887282 bytes OK
+2026/06/25-22:56:07.378 31c8 Delete type=0 #2514
+2026/06/25-22:56:09.429 31c8 Compacting 1@1 + 1@2 files
+2026/06/25-22:56:09.442 31c8 Generated table #2520@1: 1021 keys, 24428 bytes
+2026/06/25-22:56:09.442 31c8 Compacted 1@1 + 1@2 files => 24428 bytes
+2026/06/25-22:56:09.443 31c8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/25-22:56:09.443 31c8 Delete type=2 #2516
+2026/06/25-22:56:09.443 31c8 Delete type=2 #2519
+2026/06/25-23:17:12.277 31c8 Level-0 table #2522: started
+2026/06/25-23:17:12.296 31c8 Level-0 table #2522: 883338 bytes OK
+2026/06/25-23:17:12.298 31c8 Delete type=0 #2518
+2026/06/25-23:18:12.216 31c8 Compacting 1@1 + 1@2 files
+2026/06/25-23:18:12.227 31c8 Generated table #2523@1: 801 keys, 19424 bytes
+2026/06/25-23:18:12.228 31c8 Compacted 1@1 + 1@2 files => 19424 bytes
+2026/06/25-23:18:12.228 31c8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/25-23:18:12.229 31c8 Delete type=2 #2520
+2026/06/25-23:18:12.229 31c8 Delete type=2 #2522
+2026/06/25-23:41:37.133 31c8 Level-0 table #2525: started
+2026/06/25-23:41:37.149 31c8 Level-0 table #2525: 891958 bytes OK
+2026/06/25-23:41:37.171 31c8 Delete type=0 #2521
+2026/06/25-23:42:07.059 31c8 Compacting 1@1 + 1@2 files
+2026/06/25-23:42:07.072 31c8 Generated table #2526@1: 1206 keys, 29506 bytes
+2026/06/25-23:42:07.072 31c8 Compacted 1@1 + 1@2 files => 29506 bytes
+2026/06/25-23:42:07.073 31c8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/25-23:42:07.073 31c8 Delete type=2 #2523
+2026/06/25-23:42:07.073 31c8 Delete type=2 #2525

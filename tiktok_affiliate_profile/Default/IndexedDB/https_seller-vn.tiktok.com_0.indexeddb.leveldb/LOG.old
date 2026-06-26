@@ -1,0 +1,38 @@
+2026/06/22-23:01:24.412 5060 Reusing MANIFEST C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_affiliate_profile\Default\IndexedDB\https_seller-vn.tiktok.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/22-23:01:24.412 5060 Recovering log #17
+2026/06/22-23:01:24.413 5060 Reusing old log C:\Users\HG MEDIA\Desktop\CILOA_System\tiktok_affiliate_profile\Default\IndexedDB\https_seller-vn.tiktok.com_0.indexeddb.leveldb/000017.log 
+2026/06/22-23:01:24.610 55b8 Level-0 table #21: started
+2026/06/22-23:01:24.613 55b8 Level-0 table #21: 8453 bytes OK
+2026/06/22-23:01:24.615 55b8 Delete type=0 #17
+2026/06/22-23:01:24.616 6c14 Manual compaction at level-0 from '\x00\x0f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0f\x00\x00\x05' @ 1223 : 1
+2026/06/22-23:01:24.616 6c14 Compacting 1@0 + 1@1 files
+2026/06/22-23:01:24.621 6c14 Generated table #22@0: 52 keys, 4375 bytes
+2026/06/22-23:01:24.621 6c14 Compacted 1@0 + 1@1 files => 4375 bytes
+2026/06/22-23:01:24.622 6c14 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/22-23:01:24.622 6c14 Delete type=2 #21
+2026/06/22-23:01:24.623 6c14 Manual compaction at level-0 from '\x00\x0f\x00\x00\x05' @ 1223 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/06/23-10:10:50.424 55b8 Compacting 1@1 + 1@2 files
+2026/06/23-10:10:50.588 55b8 Level-0 table #25: started
+2026/06/23-10:10:50.590 55b8 Level-0 table #25: 3855 bytes OK
+2026/06/23-10:10:50.608 55b8 Delete type=2 #18
+2026/06/23-10:10:50.608 55b8 Delete type=0 #20
+2026/06/23-10:10:50.650 55b8 Generated table #23@1: 172 keys, 14959 bytes
+2026/06/23-10:10:50.650 55b8 Compacted 1@1 + 1@2 files => 14959 bytes
+2026/06/23-10:10:50.651 55b8 compacted to: files[ 1 0 1 0 0 0 0 ]
+2026/06/23-10:10:50.651 55b8 Delete type=2 #15
+2026/06/23-10:10:50.748 55b8 Delete type=2 #22
+2026/06/23-10:10:50.749 55b8 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x06\x01\x02\x01*\x00s\x00e\x00c\x00u\x00r\x00i\x00t\x00y\x00-\x00s\x00d\x00k\x00/\x00s\x00_\x00s\x00d\x00k\x00_\x00s\x00i\x00g\x00n\x00_\x00d\x00a\x00t\x00a\x00_\x00k\x00e\x00y\x00/\x00t\x00t\x00_\x00s\x00e\x00l\x00l\x00e\x00r' @ 1346 : 1
+2026/06/23-10:10:50.749 55b8 Compacting 1@0 + 0@1 files
+2026/06/23-10:10:50.751 55b8 Generated table #26@0: 61 keys, 2009 bytes
+2026/06/23-10:10:50.751 55b8 Compacted 1@0 + 0@1 files => 2009 bytes
+2026/06/23-10:10:50.752 55b8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/23-10:10:50.752 55b8 Delete type=2 #25
+2026/06/23-10:10:50.752 55b8 Manual compaction at level-0 from '\x00\x06\x01\x02\x01*\x00s\x00e\x00c\x00u\x00r\x00i\x00t\x00y\x00-\x00s\x00d\x00k\x00/\x00s\x00_\x00s\x00d\x00k\x00_\x00s\x00i\x00g\x00n\x00_\x00d\x00a\x00t\x00a\x00_\x00k\x00e\x00y\x00/\x00t\x00t\x00_\x00s\x00e\x00l\x00l\x00e\x00r' @ 1346 : 1 .. (end); will stop at (end)
+2026/06/23-10:10:50.752 55b8 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x06\x01\x02\x01*\x00s\x00e\x00c\x00u\x00r\x00i\x00t\x00y\x00-\x00s\x00d\x00k\x00/\x00s\x00_\x00s\x00d\x00k\x00_\x00s\x00i\x00g\x00n\x00_\x00d\x00a\x00t\x00a\x00_\x00k\x00e\x00y\x00/\x00t\x00t\x00_\x00s\x00e\x00l\x00l\x00e\x00r' @ 1346 : 1
+2026/06/23-10:10:50.752 55b8 Compacting 1@1 + 1@2 files
+2026/06/23-10:10:50.754 55b8 Generated table #27@1: 168 keys, 13571 bytes
+2026/06/23-10:10:50.754 55b8 Compacted 1@1 + 1@2 files => 13571 bytes
+2026/06/23-10:10:50.755 55b8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/23-10:10:50.755 55b8 Delete type=2 #23
+2026/06/23-10:10:50.755 55b8 Delete type=2 #26
+2026/06/23-10:10:50.756 55b8 Manual compaction at level-1 from '\x00\x06\x01\x02\x01*\x00s\x00e\x00c\x00u\x00r\x00i\x00t\x00y\x00-\x00s\x00d\x00k\x00/\x00s\x00_\x00s\x00d\x00k\x00_\x00s\x00i\x00g\x00n\x00_\x00d\x00a\x00t\x00a\x00_\x00k\x00e\x00y\x00/\x00t\x00t\x00_\x00s\x00e\x00l\x00l\x00e\x00r' @ 1346 : 1 .. (end); will stop at (end)
